@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- YouTube URL parsing lives in src/lib/youtube.ts with tests in src/test/youtube.test.ts; pages never parse URLs inline. Why: one tested place for supported link formats.
